@@ -31,7 +31,7 @@ Este arquivo será usado durante a oficina para praticar **commits, branches e p
 9. [ ] Nome do participante 9  
 10. [ ] Nome do participante 10  
 11. [ ] Nome do participante 11  
-12. [ ] Nome do participante 12  
+12. [x] Gabriel Liziero 12  
 13. [ ] Nome do participante 13  
 14. [ ] Nome do participante 14  
 15. [ ] Nome do participante 15  
